@@ -15,24 +15,24 @@ export const HeroContent = () => {
     <motion.div
       initial="hidden"
       animate="visible"
-      className="flex flex-col md:flex-row items-center justify-center px-5 md:px-20 mt-20 md:mt-40 w-full z-[20]"
+      className="flex flex-col md:flex-row items-center justify-center px-4 md:px-20 mt-20 md:mt-40 translate-y-[180px] md:translate-y-0 w-full z-[20]"
     >
-      <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
+      <div className="h-full w-full flex flex-col gap-5 justify-center items-center md:items-start text-center md:text-start m-auto">
         <motion.div
           variants={slideInFromTop}
           className="Welcome-box py-[8px] px-[7px] border border-[#7042f88b] opacity-[0.9] w-fit"
         >
-          <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5 inline" />
-          <h1 className="Welcome-text text-[13px] inline">
+          <SparklesIcon className="text-[#b49bff] mr-[10px] h-4 w-4 md:h-5 md:w-5 inline" />
+          <h1 className="Welcome-text text-[12px] md:text-[13px] inline">
             Data Science & AI Enthusiast
           </h1>
         </motion.div>
 
         <motion.div
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-2 mt-6 max-w-[600px] w-auto h-auto"
+          className="flex flex-col gap-2 mt-2 md:mt-6 max-w-[600px] w-auto h-auto"
         >
-          <span className="text-3xl md:text-4xl font-semibold text-gray-300">
+          <span className="text-2xl md:text-4xl font-semibold text-gray-300">
             Hey there! <span className="inline-block">👋</span>
           </span>
           <span className="text-4xl md:text-6xl font-bold text-white tracking-wide mt-2">
@@ -45,7 +45,7 @@ export const HeroContent = () => {
 
         <motion.p
           variants={slideInFromLeft(0.8)}
-          className="text-lg text-gray-400 my-5 max-w-[600px]"
+          className="text-base md:text-lg text-gray-400 my-2 md:my-5 max-w-[600px]"
         >
           I'm a pre-final year college student with a core focus on Data Science and Artificial Intelligence. I actively engage in competitive programming and enjoy developing intelligent machine learning models, solving complex algorithmic challenges, and building scalable tech solutions.
         </motion.p>
@@ -64,7 +64,7 @@ export const HeroContent = () => {
 
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center mt-10 md:mt-0"
+        className="w-full h-full flex justify-center items-center mt-12 md:mt-0"
       >
         <div className="relative w-[250px] h-[250px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden border-4 border-[#7042f88b] shadow-[0_0_40px_rgba(112,66,248,0.5)]">
           <Image

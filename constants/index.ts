@@ -64,7 +64,7 @@ export const PROJECTS = [
   },
   {
     title: "Consistent Problem Solver",
-    description: 'Maintained a rigorous 150-day+ coding streak on LeetCode, solving over 200+ algorithmic challenges. Continuously sharpening logic and data structures skills across multiple programming languages.',
+    description: 'Maintained a rigorous 300-day+ coding streak on LeetCode, solving over 400+ algorithmic challenges. Continuously sharpening logic and data structures skills across multiple programming languages.',
     image: "/projects/project-3.jpg",
     link: "https://leetcode.com/u/IZxjHeoORA/", 
   },
